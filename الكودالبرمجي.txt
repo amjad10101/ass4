@@ -1,0 +1,9 @@
+<?php
+$type = $_GET['type']
+if ($type === 'admin') {
+    echo "Admin Report";
+} else {
+    echo "User Report";
+}
+
+?>
